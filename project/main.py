@@ -8,7 +8,7 @@ import arcade
 from arcade.types import Color
 
 # --- Constants
-WINDOW_TITLE = "Platformer"
+WINDOW_TITLE = "Tiny Seeking the Pearl Adventure"
 WINDOW_WIDTH = 1280
 WINDOW_HEIGHT = 720
 
@@ -39,7 +39,7 @@ class MenuView(arcade.View):
         self.clear()
 
         arcade.draw_text(
-            "Seeking the Pearl",
+            "Tiny Seeking the Pearl Adventure",
             640,
             400,
             arcade.color.WHITE,
